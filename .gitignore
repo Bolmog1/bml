@@ -1,0 +1,13 @@
+# Cmake builds
+cmake-build-debug/
+
+# Dependancies
+tools/cJSON/
+
+# TESTS FILES
+*.bml
+*.json
+
+# Useless files
+.DS_Store
+.idea
